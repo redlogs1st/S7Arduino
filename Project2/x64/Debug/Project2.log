@@ -1,0 +1,4 @@
+﻿  MainForm.cpp
+D:\S7PLCArduinoMonitor\S7PLCArduinoMonitor\Project2\MainForm.cpp(7,33): warning C4829: Possibly incorrect parameters to function main. Consider 'int main(Platform::Array<Platform::String^>^ argv)'
+  snap7.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  Project2.vcxproj -> D:\S7PLCArduinoMonitor\S7PLCArduinoMonitor\x64\Debug\Project2.exe
